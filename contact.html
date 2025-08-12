@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Flexim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html">Flexim</a>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="services.html" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link active">Contact</a>
+                        </li>
+                    </ul>
+                    <button class="nav-btn" onclick="bookNow()">Book now</button>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main">
+        <!-- 页面标题区域 -->
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">Get in touch with our team of technology experts</p>
+            </div>
+        </section>
+
+        <!-- 联系信息 -->
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                                         <div class="contact-card">
+                         <p>123 Innovation Drive<br>Tech District, CA 90210<br>United States</p>
+                     </div>
+                     <div class="contact-card">
+                         <p>hello@flexim.com<br>support@flexim.com</p>
+                     </div>
+                     <div class="contact-card">
+                         <p>+1 (555) 123-4567<br>Mon-Fri: 9AM-6PM PST</p>
+                     </div>
+                     <div class="contact-card">
+                         <p>Available 24/7<br>Get instant support</p>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系表单和地图 -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="contact-form-grid">
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name</label>
+                                    <input type="text" id="first-name" name="first-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" name="last-name" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="consultation">Request Consultation</option>
+                                    <option value="quote">Request Quote</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="partnership">Partnership Inquiry</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" id="newsletter">
+                                    <span class="checkmark"></span>
+                                    Subscribe to our newsletter for updates and insights
+                                </label>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="map-container">
+                        <h2>Our Location</h2>
+                        <div class="map-placeholder">
+                            <div class="map-content">
+                                <span>📍 Interactive Map</span>
+                                <p>123 Innovation Drive<br>Tech District, CA 90210</p>
+                                <button class="map-btn" onclick="openMap()">Get Directions</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ区域 -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>What services do you offer?</h3>
+                        <p>We offer comprehensive technology solutions including consulting, custom development, AI integration, and digital transformation services.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How long does a typical project take?</h3>
+                        <p>Project timelines vary based on complexity. Small projects may take 2-4 weeks, while large transformations can take 3-6 months.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you work with small businesses?</h3>
+                        <p>Yes, we work with businesses of all sizes, from startups to enterprise organizations.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What is your pricing structure?</h3>
+                        <p>We offer flexible pricing models including project-based, retainer, and subscription options tailored to your needs.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you provide ongoing support?</h3>
+                        <p>Yes, we offer comprehensive support and maintenance services to ensure your solutions continue to perform optimally.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can you work remotely?</h3>
+                        <p>Absolutely! We have extensive experience working with clients remotely and can provide full services virtually.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 办公时间 -->
+        <section class="office-hours">
+            <div class="container">
+                <h2 class="section-title">Office Hours</h2>
+                <div class="hours-grid">
+                    <div class="hours-card">
+                        <h3>Main Office</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">9:00 AM - 6:00 PM PST</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Saturday</span>
+                                <span class="time">10:00 AM - 4:00 PM PST</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Sunday</span>
+                                <span class="time">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hours-card">
+                        <h3>Support Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="day">Technical Support</span>
+                                <span class="time">24/7 Available</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Emergency Contact</span>
+                                <span class="time">+1 (555) 123-4567</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA区域 -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Get Started?</h2>
+                <p>Let's discuss how we can help transform your business with innovative technology solutions.</p>
+                <button class="cta-btn" onclick="bookNow()">Schedule a Free Consultation</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Flexim</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Flexim. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 预订模态框 -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h2>Book Your Consultation</h2>
+            <form class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" name="company">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html> 

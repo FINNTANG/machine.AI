@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Flexim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html">Flexim</a>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="services.html" class="nav-link active">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                    <button class="nav-btn" onclick="bookNow()">Book now</button>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main">
+        <!-- 页面标题区域 -->
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Our Services</h1>
+                <p class="page-subtitle">Comprehensive technology solutions for modern businesses</p>
+            </div>
+        </section>
+
+        <!-- 服务详情区域 -->
+        <section class="services-detail">
+            <div class="container">
+                <!-- 技术咨询 -->
+                <div class="service-section">
+                    <div class="service-content">
+                        <h2>Technology Consulting</h2>
+                        <p>Our expert consultants provide strategic guidance to help your business navigate the complex digital landscape. We analyze your current technology infrastructure and develop customized solutions that align with your business objectives.</p>
+                        <ul class="service-features">
+                            <li>Technology infrastructure assessment</li>
+                            <li>Digital transformation strategy</li>
+                            <li>Technology roadmap planning</li>
+                            <li>Vendor selection and management</li>
+                            <li>Implementation guidance</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Get Consultation</button>
+                    </div>
+                    <div class="service-image">
+                        <div class="image-placeholder">
+                            <span>Technology Consulting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 创新解决方案 -->
+                <div class="service-section reverse">
+                    <div class="service-content">
+                        <h2>Innovation Solutions</h2>
+                        <p>We develop cutting-edge technology solutions that give your business a competitive advantage. From custom software development to AI integration, we create innovative solutions that drive growth and efficiency.</p>
+                        <ul class="service-features">
+                            <li>Custom software development</li>
+                            <li>AI and machine learning integration</li>
+                            <li>Cloud infrastructure solutions</li>
+                            <li>Mobile application development</li>
+                            <li>API development and integration</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Explore Solutions</button>
+                    </div>
+                    <div class="service-image">
+                        <div class="image-placeholder">
+                            <span>Innovation Solutions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 未来规划 -->
+                <div class="service-section">
+                    <div class="service-content">
+                        <h2>Future Planning</h2>
+                        <p>Stay ahead of the curve with our strategic technology planning services. We help you anticipate future technology trends and prepare your business for tomorrow's challenges and opportunities.</p>
+                        <ul class="service-features">
+                            <li>Technology trend analysis</li>
+                            <li>Future-ready architecture design</li>
+                            <li>Scalability planning</li>
+                            <li>Risk assessment and mitigation</li>
+                            <li>Long-term technology strategy</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Plan Your Future</button>
+                    </div>
+                    <div class="service-image">
+                        <div class="image-placeholder">
+                            <span>Future Planning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 数字化转型 -->
+                <div class="service-section reverse">
+                    <div class="service-content">
+                        <h2>Digital Transformation</h2>
+                        <p>Transform your business operations with our comprehensive digital transformation services. We guide you through every step of the process, from initial assessment to full implementation.</p>
+                        <ul class="service-features">
+                            <li>Process automation</li>
+                            <li>Data analytics implementation</li>
+                            <li>Customer experience optimization</li>
+                            <li>Workflow digitization</li>
+                            <li>Change management support</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Start Transformation</button>
+                    </div>
+                    <div class="service-image">
+                        <div class="image-placeholder">
+                            <span>Digital Transformation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 服务流程 -->
+        <section class="process-section">
+            <div class="container">
+                <h2 class="section-title">Our Process</h2>
+                <div class="process-grid">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <h3>Discovery</h3>
+                        <p>We begin by understanding your business needs, challenges, and objectives through comprehensive analysis and stakeholder interviews.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <h3>Strategy</h3>
+                        <p>Based on our findings, we develop a customized technology strategy that aligns with your business goals and budget.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <h3>Implementation</h3>
+                        <p>Our expert team executes the strategy with precision, ensuring smooth deployment and minimal disruption to your operations.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <h3>Optimization</h3>
+                        <p>We continuously monitor and optimize your technology solutions to ensure maximum performance and ROI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA区域 -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's discuss how our technology solutions can help you achieve your goals.</p>
+                <button class="cta-btn" onclick="bookNow()">Schedule a Consultation</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Flexim</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Flexim. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 预订模态框 -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h2>Book Your Consultation</h2>
+            <form class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" name="company">
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Interest</label>
+                    <select id="service" name="service">
+                        <option value="">Select a service</option>
+                        <option value="consulting">Technology Consulting</option>
+                        <option value="innovation">Innovation Solutions</option>
+                        <option value="planning">Future Planning</option>
+                        <option value="transformation">Digital Transformation</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html> 

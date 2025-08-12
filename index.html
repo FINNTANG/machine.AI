@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexim - Innovative Technology Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html">Flexim</a>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="services.html" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                    <button class="nav-btn" onclick="bookNow()">Book now</button>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main">
+        <!-- 英雄区域 -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="hero-line">Innovative Technology</span>
+                        <span class="hero-line">Solutions for Tomorrow</span>
+                    </h1>
+                </div>
+                <div class="hero-background">
+                    <!-- 背景图片将通过CSS设置 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 服务区域 -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Technology Consulting</h3>
+                        <p>Expert guidance for your digital transformation journey. We analyze your current technology infrastructure and develop customized solutions that align with your business objectives.</p>
+                        <ul class="service-features">
+                            <li>Technology infrastructure assessment</li>
+                            <li>Digital transformation strategy</li>
+                            <li>Technology roadmap planning</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Learn More</button>
+                    </div>
+                    <div class="service-card">
+                        <h3>Innovation Solutions</h3>
+                        <p>Cutting-edge technology solutions that give your business a competitive advantage. From custom software development to AI integration.</p>
+                        <ul class="service-features">
+                            <li>Custom software development</li>
+                            <li>AI and machine learning integration</li>
+                            <li>Cloud infrastructure solutions</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Learn More</button>
+                    </div>
+                    <div class="service-card">
+                        <h3>Future Planning</h3>
+                        <p>Strategic planning for tomorrow's technology needs. Stay ahead of the curve with our forward-thinking approach.</p>
+                        <ul class="service-features">
+                            <li>Technology trend analysis</li>
+                            <li>Future-ready architecture design</li>
+                            <li>Scalability planning</li>
+                        </ul>
+                        <button class="service-btn" onclick="bookNow()">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 统计数据区域 -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Team Members</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于我们区域 -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">About Flexim</h2>
+                <div class="about-content">
+                    <p>Founded in 2018, Flexim emerged from a vision to bridge the gap between cutting-edge technology and practical business solutions. We recognized that many organizations struggled to harness the full potential of digital innovation, often due to complex implementations and lack of strategic guidance.</p>
+                    <p>Today, we're proud to have helped over 200 companies across various industries transform their operations and achieve remarkable growth through intelligent technology solutions.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <p>We constantly explore emerging technologies and creative solutions.</p>
+                        </div>
+                        <div class="feature-item">
+                            <p>We build long-term relationships with our clients.</p>
+                        </div>
+                        <div class="feature-item">
+                            <p>We maintain the highest standards in everything we do.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 客户案例区域 -->
+        <section class="case-studies">
+            <div class="container">
+                <h2 class="section-title">Success Stories</h2>
+                <div class="case-studies-grid">
+                    <div class="case-study">
+                        <div class="case-image">
+                            <div class="image-placeholder">
+                                <span>Case Study 1</span>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <h3>TechCorp Digital Transformation</h3>
+                            <p>Helped a mid-size manufacturing company increase efficiency by 40% through comprehensive digital transformation.</p>
+                            <div class="case-results">
+                                <span class="result">40% Efficiency Increase</span>
+                                <span class="result">$2M Annual Savings</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="case-study">
+                        <div class="case-image">
+                            <div class="image-placeholder">
+                                <span>Case Study 2</span>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <h3>StartupScale AI Integration</h3>
+                            <p>Implemented AI-powered analytics for a growing startup, resulting in 300% revenue growth.</p>
+                            <div class="case-results">
+                                <span class="result">300% Revenue Growth</span>
+                                <span class="result">50% Cost Reduction</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系区域 -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="contact-title">Contact Us</h2>
+                        <p class="contact-description">Interested in working together? Fill out some info and we will be in touch shortly. We can't wait to hear from you!</p>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name (required)</label>
+                                <div class="name-fields">
+                                    <input type="text" id="first-name" name="first-name" placeholder="First Name" required>
+                                    <input type="text" id="last-name" name="last-name" placeholder="Last Name" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email (required)</label>
+                                <input type="email" id="email" name="email" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message (required)</label>
+                                <textarea id="message" name="message" placeholder="Message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="send-btn">Send</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Flexim</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Flexim. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 预订模态框 -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h2>Book Your Consultation</h2>
+            <form class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" name="company">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html> 
